@@ -62,7 +62,7 @@
 
 ### MuonIdDQM
 * MuonIdDQM
-  * [x] DQMOffline/Muoninterface/MuonIdDQM.h
+  * [x] DQMOffline/Muon/interface/MuonIdDQM.h
   * [x] DQMOffline/Muon/src/MuonIdDQM.cc
   * [ ] DQMOffline/Muon/python/muonIdDQM_cfi.py
   * [ ] DQMOffline/Muon/python/muonMonitors_cff.py
@@ -98,3 +98,18 @@
 * SegmentsTrackAssociator
   * [ ] RecoMuon/TrackingTools/interface/SegmentsTrackAssociator.h
   * [ ] RecoMuon/TrackingTools/src/SegmentsTrackAssociator.cc
+
+
+# Snippets
+```c++
+  useGEM_ = ps.getUntrackedParameter<bool>("useGEM");
+```
+
+```python
+    useGEM = cms.untracked.bool(False),
+```
+
+```python
+from Configuration.Eras.Modifier_run3_GEM_cff import run3_GEM
+run3_GEM.toReplaceWith(, useGEM=cms.untracked.bool(True))
+```
