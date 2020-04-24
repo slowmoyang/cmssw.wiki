@@ -76,8 +76,8 @@
   * [x] DQMOffline/Muon/interface/MuonRecoAnalyzer.h
   * [x] DQMOffline/Muon/src/MuonRecoAnalyzer.cc
   * [x] DQMOffline/Muon/python/muonRecoAnalyzer_cfi.py
-  * [ ] DQMOffline/Muon/python/muonAnalyzer_cff.py
-  * [ ] DQMOffline/Muon/python/muonCosmicAnalyzer_cff.py
+  * [x] ~~DQMOffline/Muon/python/muonAnalyzer_cff.py~~
+  * [x] ~~DQMOffline/Muon/python/muonCosmicAnalyzer_cff.py~~
   * [ ] DQM/MuonMonitor/python/muonCosmicAnalyzer_cff.py
 
 ### MuonTestSummary
