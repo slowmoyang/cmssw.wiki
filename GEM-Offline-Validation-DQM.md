@@ -28,9 +28,9 @@
 * MuonIdVal
   * [x] Validation/MuonIdentification/interface/MuonIdVal.h
   * [x] Validation/MuonIdentification/src/MuonIdVal.cc
-  * [ ] Validation/MuonIdentification/python/muonIdVal_cfi.py
-  * [ ] Validation/MuonIdentification/python/muonIdVal_cff.py
-  * [ ] Validation/MuonIdentification/test/MuonIdValToEDM_cfg.py
+  * [x] Validation/MuonIdentification/python/muonIdVal_cfi.py
+  * [x] ~~Validation/MuonIdentification/python/muonIdVal_cff.py~~
+  * [x] ~~Validation/MuonIdentification/test/MuonIdValToEDM_cfg.py~~
   * [ ] Validation/Configuration/python/globalValidation_cff.py
   * [ ] Configuration/StandardSequences/python/Validation_cff.py
 * Muon
