@@ -45,8 +45,8 @@
 ### MuonAlignmentAnalyzer
   * [ ] Alignment/OfflineValidation/plugins/MuonAlignmentAnalyzer.h
   * [ ] Alignment/OfflineValidation/plugins/MuonAlignmentAnalyzer.cc
-  * [ ] Alignment/OfflineValidation/python/MuonAlignmentAnalyzer_cfi.py
-  * [ ] Alignment/OfflineValidation/test/testMuonAlignmentMonitor_cfg.py
+  * [x] Alignment/OfflineValidation/python/MuonAlignmentAnalyzer_cfi.py
+  * [x] ~~Alignment/OfflineValidation/test/testMuonAlignmentMonitor_cfg.py~~
 
 # RecoLocalMuon/GEMEfficiency
 ### GEMEfficiency
