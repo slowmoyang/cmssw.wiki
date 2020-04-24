@@ -1,0 +1,100 @@
+# Validation/RecoMuon
+### MuonTrackValidator
+* MuonTrackValidator
+  * [ ] Validation/RecoMuon/plugins/MuonTrackValidator.h
+  * [ ] Validation/RecoMuon/plugins/MuonTrackValidator.cc
+  * [ ] Validation/RecoMuon/python/MuonTrackValidator_cfi.py
+  * [ ] Validation/RecoMuon/python/muonValidation_cff.py
+  * [ ] Validation/RecoMuon/python/muonValidationHLT_cff.py
+  * [ ] Validation/RecoMuon/python/tabp_muonValidation_cff.py
+  * [ ] Validation/RecoMuon/python/tabp_muonValidationHLT_cff.py
+  * [ ] RecoMuon/MuonIdentification/test/testME0MuonAnalyzer_fullreco.py
+  * [ ] Validation/RecoHI/python/muonValidationHeavyIons_cff.py
+
+### MuonTrackAnalyzer
+* MuonTrackAnalyzer
+  * [ ] Validation/RecoMuon/src/MuonTrackAnalyzer.h
+  * [ ] Validation/RecoMuon/src/MuonTrackAnalyzer.cc
+  * [ ] Validation/RecoMuon/python/MuonAnalyzers_cfi.py
+
+### MuonTrackResidualAnalyzer
+* MuonTrackResidualAnalyzer
+  * [ ] Validation/RecoMuon/src/MuonTrackResidualAnalyzer.h
+  * [ ] Validation/RecoMuon/src/MuonTrackResidualAnalyzer.cc
+  * [ ] Validation/RecoMuon/python/MuonAnalyzers_cfi.py
+
+# Validation/MuonIdentification
+### MuonIdVal
+* MuonIdVal
+  * [x] Validation/MuonIdentification/interface/MuonIdVal.h
+  * [x] Validation/MuonIdentification/src/MuonIdVal.cc
+  * [ ] Validation/MuonIdentification/python/muonIdVal_cfi.py
+  * [ ] Validation/MuonIdentification/python/muonIdVal_cff.py
+  * [ ] Validation/MuonIdentification/test/MuonIdValToEDM_cfg.py
+  * [ ] Validation/Configuration/python/globalValidation_cff.py
+  * [ ] Configuration/StandardSequences/python/Validation_cff.py
+* Muon
+  * [ ] DataFormats/MuonReco/interface/Muon.h
+  * [ ] DataFormats/MuonReco/src/Muon.cc
+* TrackDetectorAssociator
+  * [ ] TrackingTools/TrackAssociator/interface/TrackDetectorAssociator.h
+  * [ ] TrackingTools/TrackAssociator/src/TrackDetectorAssociator.cc
+  * [ ] TrackingTools/TrackAssociator/python/default_cfi.py
+
+# Alignment/OfflineValidation
+### MuonAlignmentAnalyzer
+  * [ ] Alignment/OfflineValidation/plugins/MuonAlignmentAnalyzer.h
+  * [ ] Alignment/OfflineValidation/plugins/MuonAlignmentAnalyzer.cc
+  * [ ] Alignment/OfflineValidation/python/MuonAlignmentAnalyzer_cfi.py
+  * [ ] Alignment/OfflineValidation/test/testMuonAlignmentMonitor_cfg.py
+
+# RecoLocalMuon/GEMEfficiency
+### GEMEfficiency
+  * [ ] RecoLocalMuon/GEMEfficiency/plugins/GEMEfficiency.h
+  * [ ] RecoLocalMuon/GEMEfficiency/plugins/GEMEfficiency.cc
+
+# DQMOffline/Muon
+### GEMOfflineMonitor
+* GEMOfflineMonitor
+  * [ ] DQMOffline/Muon/interface/GEMOfflineMonitor.h
+  * [ ] DQMOffline/Muon/src/GEMOfflineMonitor.cc
+  * [ ] DQMOffline/Muon/python/GEMMonitor_cfi.py
+
+### MuonIdDQM
+* MuonIdDQM
+  * [x] DQMOffline/Muoninterface/MuonIdDQM.h
+  * [x] DQMOffline/Muon/src/MuonIdDQM.cc
+  * [ ] DQMOffline/Muon/python/muonIdDQM_cfi.py
+  * [ ] DQMOffline/Muon/python/muonMonitors_cff.py
+  * [ ] DQMOffline/Muon/python/muonCosmicMonitors_cff.py
+  * [ ] DQMOffline/Muon/test/muonMonitors_cff.py
+  * [ ] DQMOffline/Muon/doc/Muon.doc
+  * [ ] Validation/MuonIdentification/python/muonIdVal_cff.py
+
+### MuonRecoAnalyzer
+* MuonRecoAnalyzer
+  * [ ] DQMOffline/Muon/interface/MuonRecoAnalyzer.h
+  * [ ] DQMOffline/Muon/src/MuonRecoAnalyzer.cc
+  * [ ] DQMOffline/Muon/python/muonRecoAnalyzer_cfi.py
+  * [ ] DQMOffline/Muon/python/muonAnalyzer_cff.py
+  * [ ] DQMOffline/Muon/python/muonCosmicAnalyzer_cff.py
+  * [ ] DQM/MuonMonitor/python/muonCosmicAnalyzer_cff.py
+
+### MuonTestSummary
+* MuonTestSummary
+  * [ ] DQMOffline/Muon/src/MuonTestSummary.cc
+  * [ ] DQMOffline/Muon/python/muonTestSummary_cfi.py
+  * [ ] DQMOffline/Muon/python/muonTestSummaryCosmics_cfi.py
+  * [ ] DQMOffline/Muon/python/muonQualityTests_cff.py
+
+### SegmentTrackAnalyzer
+* SegmentTrackAnalyzer
+  * [ ] DQMOffline/Muon/interface/SegmentTrackAnalyzer.h
+  * [ ] DQMOffline/Muon/src/SegmentTrackAnalyzer.cc
+  * [ ] DQMOffline/Muon/python/segmentTrackAnalyzer_cfi.py
+  * [ ] DQMOffline/Muon/python/muonAnalyzer_cff.py
+  * [ ] DQMOffline/Muon/python/muonCosmicAnalyzer_cff.py
+  * [ ] DQM/MuonMonitor/python/muonCosmicAnalyzer_cff.py
+* SegmentsTrackAssociator
+  * [ ] RecoMuon/TrackingTools/interface/SegmentsTrackAssociator.h
+  * [ ] RecoMuon/TrackingTools/src/SegmentsTrackAssociator.cc
