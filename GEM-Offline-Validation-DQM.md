@@ -91,10 +91,10 @@
 * SegmentTrackAnalyzer
   * [ ] DQMOffline/Muon/interface/SegmentTrackAnalyzer.h
   * [ ] DQMOffline/Muon/src/SegmentTrackAnalyzer.cc
-  * [ ] DQMOffline/Muon/python/segmentTrackAnalyzer_cfi.py
-  * [ ] DQMOffline/Muon/python/muonAnalyzer_cff.py
-  * [ ] DQMOffline/Muon/python/muonCosmicAnalyzer_cff.py
-  * [ ] DQM/MuonMonitor/python/muonCosmicAnalyzer_cff.py
+  * [x] DQMOffline/Muon/python/segmentTrackAnalyzer_cfi.py
+  * [x] ~~DQMOffline/Muon/python/muonAnalyzer_cff.py~~
+  * [x] ~~DQMOffline/Muon/python/muonCosmicAnalyzer_cff.py~~
+  * [x] ~~DQM/MuonMonitor/python/muonCosmicAnalyzer_cff.py~~
 * SegmentsTrackAssociator
   * [ ] RecoMuon/TrackingTools/interface/SegmentsTrackAssociator.h
   * [ ] RecoMuon/TrackingTools/src/SegmentsTrackAssociator.cc
