@@ -64,12 +64,12 @@
 * MuonIdDQM
   * [x] DQMOffline/Muon/interface/MuonIdDQM.h
   * [x] DQMOffline/Muon/src/MuonIdDQM.cc
-  * [ ] DQMOffline/Muon/python/muonIdDQM_cfi.py
-  * [ ] DQMOffline/Muon/python/muonMonitors_cff.py
-  * [ ] DQMOffline/Muon/python/muonCosmicMonitors_cff.py
-  * [ ] DQMOffline/Muon/test/muonMonitors_cff.py
+  * [x] DQMOffline/Muon/python/muonIdDQM_cfi.py
+  * [x] ~~DQMOffline/Muon/python/muonMonitors_cff.py~~
+  * [x] ~~DQMOffline/Muon/python/muonCosmicMonitors_cff.py~~
+  * [x] ~~DQMOffline/Muon/test/muonMonitors_cff.py~~
   * [ ] DQMOffline/Muon/doc/Muon.doc
-  * [ ] Validation/MuonIdentification/python/muonIdVal_cff.py
+  * [x] ~~Validation/MuonIdentification/python/muonIdVal_cff.py~~
 
 ### MuonRecoAnalyzer
 * MuonRecoAnalyzer
