@@ -82,6 +82,7 @@
 
 ### MuonTestSummary
 * MuonTestSummary
+  * [ ] DQMOffline/Muon/interface/MuonTestSummary.h
   * [ ] DQMOffline/Muon/src/MuonTestSummary.cc
   * [ ] DQMOffline/Muon/python/muonTestSummary_cfi.py
   * [ ] DQMOffline/Muon/python/muonTestSummaryCosmics_cfi.py
