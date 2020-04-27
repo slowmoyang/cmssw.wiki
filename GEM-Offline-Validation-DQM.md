@@ -1,9 +1,9 @@
 # Validation/RecoMuon
 ### MuonTrackValidator
 * MuonTrackValidator
-  * [ ] Validation/RecoMuon/plugins/MuonTrackValidator.h
-  * [ ] Validation/RecoMuon/plugins/MuonTrackValidator.cc
-  * [ ] Validation/RecoMuon/python/MuonTrackValidator_cfi.py
+  * [x] ~~Validation/RecoMuon/plugins/MuonTrackValidator.h~~
+  * [x] ~~Validation/RecoMuon/plugins/MuonTrackValidator.cc~~
+  * [x] ~~Validation/RecoMuon/python/MuonTrackValidator_cfi.py~~
   * [ ] Validation/RecoMuon/python/muonValidation_cff.py
   * [ ] Validation/RecoMuon/python/muonValidationHLT_cff.py
   * [ ] Validation/RecoMuon/python/tabp_muonValidation_cff.py
