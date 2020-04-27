@@ -85,8 +85,8 @@
   * [ ] DQMOffline/Muon/interface/MuonTestSummary.h
   * [ ] DQMOffline/Muon/src/MuonTestSummary.cc
   * [ ] DQMOffline/Muon/python/muonTestSummary_cfi.py
-  * [ ] DQMOffline/Muon/python/muonTestSummaryCosmics_cfi.py
-  * [ ] DQMOffline/Muon/python/muonQualityTests_cff.py
+  * [x] ~~DQMOffline/Muon/python/muonTestSummaryCosmics_cfi.py~~
+  * [x] ~~DQMOffline/Muon/python/muonQualityTests_cff.py~~
 
 ### SegmentTrackAnalyzer
 * SegmentTrackAnalyzer
