@@ -90,8 +90,8 @@
 
 ### SegmentTrackAnalyzer
 * SegmentTrackAnalyzer
-  * [ ] DQMOffline/Muon/interface/SegmentTrackAnalyzer.h
-  * [ ] DQMOffline/Muon/src/SegmentTrackAnalyzer.cc
+  * [x] DQMOffline/Muon/interface/SegmentTrackAnalyzer.h
+  * [x] DQMOffline/Muon/src/SegmentTrackAnalyzer.cc
   * [x] DQMOffline/Muon/python/segmentTrackAnalyzer_cfi.py
   * [x] ~~DQMOffline/Muon/python/muonAnalyzer_cff.py~~
   * [x] ~~DQMOffline/Muon/python/muonCosmicAnalyzer_cff.py~~
