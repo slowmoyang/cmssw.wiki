@@ -9,17 +9,19 @@ scram b
 ```
 
 `GEMOfflineMonitor-from-CMSSW_11_1_0_pre6` is a main branch to update.
-`GEMOfflineMonitor-extra-from-CMSSW_11_1_0_pre6` is a patch to store muonGEMDigis when era is Run3.
 
-It is better to use slice test data.
+`GEMOfflineMonitor-extra-from-CMSSW_11_1_0_pre6` is a patch to store muonGEMDigis when era is Run3. (muonGEMDigis is stored when data tier is `FEVT`(full event).
+
+If you wanna know CMS data tier, please check [a twiki page](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookDataFormats)
+
 
 # Test with MC samples
 We use `runTheMatrix.py` to generate MC samples.
-[Here](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CompOpsRelValWMAOperations#run_TheMatrix_py_command_and_its) is a short description about `runTheMatrix.py`
+[This twiki page](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CompOpsRelValWMAOperations#run_TheMatrix_py_command_and_its) gives a short description about `runTheMatrix.py`
 
 Actually, `runTheMatrix.py` produces several python config files using `cmsDriver.py`.
 
-Here is a [twiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideCmsDriver) about `cmsDriver.py`.
+Here is [a twiki page](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideCmsDriver) about `cmsDriver.py`.
 It will be very helpful.
 
 ### Run3
@@ -43,7 +45,7 @@ After the job is done, you can see five python configs (+ output ROOT files and 
 
 To increase statistic, we need to slightly change configs.
 
-If you wanna understand config in detail, there are twikis describing it.
+If you wanna understand config in detail, there are twiki pages describing it.
 * [4.1.3 Introduction to CMS Configuration Files](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookConfigFileIntro)
 * [Description of the cmsRun Python Configuration Syntax](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideAboutPythonConfigFile)
 
@@ -130,3 +132,6 @@ If you modify `GEMOfflineMonitor`, please recompile cmssw and run step3 and step
 ```bash
 runTheMatrix.py -w upgrade -l 24811.0
 ```
+
+# Test with Slice Test Data
+`TODO`
