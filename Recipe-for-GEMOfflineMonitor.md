@@ -13,36 +13,64 @@ scram b
 
 It is better to use slice test data.
 
-# Ten muons simulations
-* Run3
-The following command generates 5 python configuration scripts to simulate the ten muons event.
+# Test with MC samples
+We use `runTheMatrix.py` to generate MC samples.
+[Here](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CompOpsRelValWMAOperations#run_TheMatrix_py_command_and_its) is a short description about `runTheMatrix.py`
+
+Actually, `runTheMatrix.py` produces several python config files using `cmsDriver.py`.
+
+Here is a [twiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideCmsDriver) about `cmsDriver.py`.
+It will be very helpful.
+
+### Run3
+Now, let's start to generate ten muons with Run3 condition using the following command.
 ```bash
-runTheMatrix.py -w upgrade --dryRun -l 11611.0
+runTheMatrix.py -w upgrade -l 11611.0
+```
+This command produces python configs needed and generate 10 events. (for test before generating a lot of events.)
+
+It takes time to execute whole simulation steps.
+
+After the job is done, you can see five python configs (+ output ROOT files and logs) under a very long name directory. (If not, something is wrong and please check `runall-report-step123-.log`.)
+```
+11611.0_TenMuExtendedE_0_200+TenMuExtendedE_0_200_pythia8_2021_GenSimFull+DigiFull_2021+RecoFull_2021+HARVESTFull_2021+ALCAFull_2021
+|--- TenMuExtendedE_0_200_pythia8_cfi_GEN_SIM.py
+|--- step2_DIGI_L1_DIGI2RAW_HLT.py
+|--- step3_RAW2DIGI_L1Reco_RECO_RECOSIM_EI_PAT_VALIDATION_DQM.py
+|--- step4_HARVESTING.py
+|--- step5_ALCA.py
 ```
 
-You can see the 
+To increase statistic, we need to slightly change configs.
 
+If you wanna understand config in detail, there are twikis describing it.
+* [4.1.3 Introduction to CMS Configuration Files](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookConfigFileIntro)
+* [Description of the cmsRun Python Configuration Syntax](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideAboutPythonConfigFile)
 
-Before running commands, we need to change the setting.
 
 Firstly, we need to increase the number of events to be generated. 1000 events are enough.
-```bash
+```python
 # TenMuExtendedE_0_200_pythia8_cfi_GEN_SIM.py
 process.maxEvents = cms.untracked.PSet(
-    input = cms.untracked.int32(1000), # NOTE default should be 10.
+    input = cms.untracked.int32(1000), # NOTE default is 10.
     output = cms.optional.untracked.allowed(cms.int32,cms.PSet)
 )
 ```
 
 By default, the eta direction of generated muons follows the uniform distribution ranging from -4.0 to 4.0.
 
-To increase the number of muon toward GEM, I usually fix eta range to GEM eta coverage. (for example, (1.5, 2.23) for run3)
+To increase the number of muon toward GEM, I usually fix eta range to GEM eta coverage.
+For example, I set eta range to (1.5, 2.23) when the era is run3. (slightly larger than actual GE11 coverage.)
 
 With the updated eta range, Pythia8-gun shoots 5 anti-muons to (1.5, 2.23) and 5 muons to (-2.23, -1.5).
 
-I think this asymmetry will be fine for our task.
+I think it doesn't have a problem with this asymmetry to check if GEMOfflineMonitor works well.
 
-```bash
+If you hate the asymmetry, you can set `ParticleId` to `cms.vint32(-13, -13, -13, 13, 13, 13)`.
+
+And then our samples are twelve muons. (Don't forget a argument `AddAntiParticle = cms.bool(True)`)
+
+```python
 # TenMuExtendedE_0_200_pythia8_cfi_GEN_SIM.py
 process.generator = cms.EDFilter("Pythia8EGun",
     PGunParameters = cms.PSet(
@@ -64,8 +92,41 @@ process.generator = cms.EDFilter("Pythia8EGun",
 )
 ```
 
+Another modification is to set the `maxEvents` to -1, which means no limit, for step2 ~ step4. (We don't need step5)
 
-* Phase2
+```python
+# step2_DIGI_L1_DIGI2RAW_HLT.py
+process.maxEvents = cms.untracked.PSet(
+    input = cms.untracked.int32(-1), # NOTE default is 10.
+    output = cms.optional.untracked.allowed(cms.int32,cms.PSet)
+)
+```
+
+```python
+# step3_RAW2DIGI_L1Reco_RECO_RECOSIM_EI_PAT_VALIDATION_DQM.py
+process.maxEvents = cms.untracked.PSet(
+    input = cms.untracked.int32(-1),
+    output = cms.optional.untracked.allowed(cms.int32,cms.PSet)
+)
+```
+
+```python
+# step4_HARVESTING.py
+process.maxEvents = cms.untracked.PSet(
+    input = cms.untracked.int32(-1),
+    output = cms.optional.untracked.allowed(cms.int32,cms.PSet)
+)
+```
+
+And then, let's re-run scripts step-by-step.
+```bash
+cmsRun TenMuExtendedE_0_200_pythia8_cfi_GEN_SIM.py
+```
+
+If you modify `GEMOfflineMonitor`, please recompile cmssw and run step3 and step4 again.
+
+
+### Phase2
 ```bash
 runTheMatrix.py -w upgrade -l 24811.0
 ```
